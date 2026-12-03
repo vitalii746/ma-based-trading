@@ -1,0 +1,31 @@
+name: Research code checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install package
+        run: python -m pip install -e .
+      - name: Verify research source integrity
+        run: python scripts/verify_source.py
+      - name: Run existing unit tests
+        run: python -m unittest discover -s projects/trend_regime_detection/tests -p "test_*.py" -v
+      - name: Test report equivalence checks
+        run: python -m unittest discover -s tests -p "test_*.py" -v
+      - name: Run offline demonstration
+        run: python examples/synthetic_demo.py

@@ -1,0 +1,9 @@
+[project]
+name = "trend-regime-detection"
+version = "0.1.0"
+description = "Simple trend regime detection tools."
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,6 @@
+timeframe,ma_window,threshold_pct,leverage,allocation_fraction,fee,funding_rate_per_day,initial_cash_usd,tax_rate,final_portfolio_after_tax_usd,total_return_after_tax_pct,total_tax_paid_usd,win_rate_pct,knockout_rate_pct,completed_trades,skipped_trades,max_concurrent_positions,symbols_tested,symbols_traded
+1W,50,10.0,10.0,0.05,0.01,0.0,1000.0,0.26375,1612.63,61.2629,219.46,32.7103,58.4112,214,0,42,46,46
+1W,100,5.0,10.0,0.03,0.01,0.0,1000.0,0.26375,847.19,-15.2806,0.0,29.1457,55.7789,199,0,44,46,46
+1d,50,15.0,10.0,0.03,0.01,0.0,1000.0,0.26375,1333.85,33.3846,119.59,24.4275,67.9389,131,0,20,31,31
+1d,100,10.0,10.0,0.03,0.01,0.0,1000.0,0.26375,1549.65,54.9648,196.9,33.3333,50.3333,300,0,40,47,47
+1d,200,10.0,10.0,0.03,0.01,0.0,1000.0,0.26375,1698.73,69.8731,250.31,35.4839,54.4355,248,0,42,46,46

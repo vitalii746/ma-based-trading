@@ -1,0 +1,2 @@
+timeframe,ma_window,threshold_pct,leverage,allocation_fraction,fee,funding_rate_per_day,initial_cash_usd,tax_rate,final_portfolio_after_tax_usd,total_return_after_tax_pct,total_tax_paid_usd,win_rate_pct,knockout_rate_pct,completed_trades,skipped_trades,max_concurrent_positions,symbols_tested,symbols_traded
+1d,200,10.0,10.0,0.03,0.01,0.0,1000.0,0.26375,13436.07,1243.6074,4455.04,38.3838,47.8114,297,0,40,50,50

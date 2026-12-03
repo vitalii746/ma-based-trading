@@ -1,0 +1,17 @@
+{
+  "source": "Historical backtest output reports",
+  "training_report_count": 103,
+  "validation_report_count": 109,
+  "training_grid_rows": 120,
+  "source_report_sha256": {
+    "training/taxed_capital_constrained_long_portfolio_by_strategy": "107f3fff7ac98b6a815c6e0ccd77883f35ccf69c673704eb5bccb889fc483a5a",
+    "training/taxed_annual_tax_by_strategy": "0b88f4becb4b828ca843555f962f30a59cfa67c8c64c687d274aebffbdca24ba",
+    "training/equal_weight_buy_hold_baseline": "de869629e40be532d24c90e7e2a3f178ce3bb3e3d20de9a66eec785bef66db2f",
+    "training/cagr_baseline": "7a2a30e77bc7f3a3fe1f2f57e26b67d58ae09bed11bdcc675c27412a0f39b433",
+    "validation/taxed_capital_constrained_long_portfolio_by_strategy": "d6854c7c187c1de186dfb49ca2522f90af7544c9105b8c4146ab03e3e8d5ed46",
+    "validation/taxed_annual_tax_by_strategy": "e97d6870bc03c8b2fe228d5bbc920b1e5dc2054f34780d370a6f229707063783",
+    "validation/equal_weight_buy_hold_baseline": "27906f675f85e6891f82d6f88679825356827ff72e0897d4f3e918c3b306226c",
+    "validation/cagr_baseline": "fe7a6f77df5bc9464eba1c204021fda588741874c29c8f85066fa229f01828e2"
+  },
+  "supplementary_grid_rows": 24
+}

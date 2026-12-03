@@ -5,7 +5,7 @@ Independent quantitative data science project exploring how moving-average windo
 
 [![Research code checks](https://github.com/vitalii746/ma-based-trading/actions/workflows/tests.yml/badge.svg)](https://github.com/vitalii746/ma-based-trading/actions/workflows/tests.yml)
 
-**Historical reproduction verified:** A complete historical backtest run from a fresh clone on 3 December 2026 reproduced all reported headline metrics and 212 deterministic output CSVs within numerical precision.
+**Historical reproduction verified:** A complete local historical backtest on 3 December 2026 reproduced all reported headline metrics and 212 deterministic output CSVs within numerical precision.
 
 ## What this project demonstrates
 
@@ -139,7 +139,7 @@ The first command installs the project and dependencies; the second runs a deter
 
 ## Verification and reproducibility
 
-The complete historical experiment was rerun from a fresh clone of this repository using Python 3.11.3 on 3 December 2026. All headline metrics and 212 deterministic output CSVs matched the reference results within numerical precision.
+The complete historical experiment was reproduced locally using Python 3.11.3 on 3 December 2026. All headline metrics and 212 deterministic output CSVs matched the reference results within numerical precision.
 
 Automated tests on Python 3.11 and 3.12 cover signal generation, trade execution, portfolio accounting, data ingestion, report generation and published-result consistency. The offline demonstration requires no external data.
 

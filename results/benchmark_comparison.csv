@@ -1,0 +1,7 @@
+phase,benchmark,final_value_usd
+training,Selected strategy (after simplified tax),1698.73
+training,Equal-weight buy and hold,1510.31
+training,10% CAGR reference,2592.73
+validation,Selected strategy (after simplified tax),13436.07
+validation,Equal-weight buy and hold,3093.9
+validation,10% CAGR reference,2934.86
